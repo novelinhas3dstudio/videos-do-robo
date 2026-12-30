@@ -6,7 +6,8 @@ Dois vídeos verticais por dia, às 11:00 e às 18:00 de Manaus (1080x1920, 20 a
 
 ## Cronograma (um dia sim, um dia não)
 - **Dia do Bipo** (30/12, 01/01, 03/01...): 2 vídeos dele, sobre curiosidades e IA. **Mínimo de 40 segundos** (ideal 42 a 50).
-- **Dia do personagem novo** (31/12, 02/01, 04/01...): 1 "E se...?" e 1 "Nessa cidade". **1 minuto e pouco** (1:05 a 1:15). Personagem: AINDA NÃO DEFINIDO. Até lá, o Bipo cobre esses dias.
+- **Dia do personagem novo** (31/12, 02/01, 04/01...): 1 "E se...?" e 1 "Nessa cidade". **1 minuto e pouco** (1:05 a 1:15). Personagem: **Capi**, a capivara repórter, calma até no caos (chapéu de repórter, terno vermelho, gravata azul, microfone amarelo, olhos meio fechados). Desenho em `estudio/capi/desenho-das-opcoes.html` (bloco P1). Voz: Rebeca `0cbJtWrvYRsXFL9VQf9b`, `eleven_v4`, uma versão só, cerca de 1.100 letras faladas = 72 s = 551 créditos.
+- O "Nessa cidade" de 31/12 já tem voz e roteiro prontos: `videos/2026-12-31-nessa-cidade-proibido-reclamar`.
 
 ## Formato "Nessa cidade" (desenho 2D, só ritmo e estrutura da referência)
 1. Regra maluca logo na primeira frase. 2. Como funciona, com um elemento visual que aparece em todo mundo. 3. Dois ou três exemplos rápidos, cada um maior que o outro. 4. Quem tentou burlar. 5. Alguém comum quebra tudo. 6. Virada ou pergunta no fim.
