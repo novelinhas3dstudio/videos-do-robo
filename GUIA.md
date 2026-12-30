@@ -1,0 +1,21 @@
+# Vídeos do robô: como fazer um por dia
+
+Um vídeo vertical por dia (1080x1920, 20 a 35 s) com o robô apresentando. Tudo é montado por código, sem vídeo pago.
+
+## Passo a passo
+1. **Tema.** Ver a tabela "Já feitos" e não repetir. Rodar os estilos: humor, dica de IA, curiosidade, trabalhar com IA, ache a mentira, teste de preço, série "Dia N", **"E se...?"** (ideias em `IDEIAS.md`).
+2. **Fatos.** Curiosidade e dica: conferir em pelo menos 2 fontes boas e anotar os links em `fontes.md` na pasta do vídeo. Sem fonte, trocar de tema. Nada de saúde, política, dinheiro garantido ou pessoa real.
+3. **Roteiro.** Gancho nos 2 primeiros segundos, frases curtas, final que pede comentário, marcação ou "salva". Texto original.
+4. **Voz.** ElevenLabs `eleven_v4`, voz Paulo `o1OFbwdvCgUIEgO4HfqF`, 1 geração. Guardar os tempos das palavras em `palavras.json` ([texto, início, fim], sem as marcações entre colchetes).
+5. **Pasta nova** em `videos/AAAA-MM-DD-estilo-tema/`, copiando `cena.html` e `audio.py` do último vídeo. Mudar em `cena.html`: `G` (grupos de legenda), `vis(t)` (o que aparece em cima), as caras em `face(t)` e os gestos em `draw(t)`. Em `audio.py`: pausas e efeitos.
+6. `python audio.py PASTA PASTA` (precisa de numpy e scipy), `node estudio/render.js PASTA ver 1,5,9...` e OLHAR os quadros. Nada cortado, nada em cima da legenda, português certo.
+7. `bash estudio/monta.sh PASTA`, olhar uma folha de quadros, conferir duração e volume.
+8. Commit e push na `main`. Link público: `https://raw.githubusercontent.com/novelinhas3dstudio/videos-do-robo/main/PASTA/video.mp4`. Conferir que abre.
+9. Agendar no Instagram como REEL, com legenda curta, 3 a 5 hashtags e aviso de conteúdo feito com IA.
+
+Textos da legenda ficam entre y 222 e 392; desenhos entre y 430 e 950; o robô ocupa de 960 para baixo.
+
+## Já feitos
+| Data | Estilo | Tema | Pasta |
+|---|---|---|---|
+| 2026-12-30 | humor | Vida de robô: gostei mais do primeiro | videos/2026-12-30-humor-vida-de-robo |
