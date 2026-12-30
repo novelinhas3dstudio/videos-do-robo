@@ -20,6 +20,14 @@ Troca de cena a cada 3 a 5 segundos. História, personagem, falas e desenhos sem
 - Sempre animado: nada de imagem parada, sequência de fotos, vídeo em looping ou só texto na tela.
 - Fatos conferidos. Temas variados, sem repetir roteiro.
 
+## Temas em alta (pedido da pessoa em 30/12: "lembre de pegar coisas virais")
+- Antes de escolher o tema, pesquisar na internet o que está em alta no Brasil nos últimos dias: assuntos, memes, perguntas, notícias leves, novidades de IA, datas.
+- Dar preferência a tema em alta que combine com o Bipo ou com a Capi. Se nada combinar, usar um tema que sempre interessa (dinheiro, celular, trabalho, comida, sono, bichos, medo, "você sabia").
+- Pegar o ASSUNTO e o jeito de prender, nunca o vídeo, a fala, a música ou o personagem de outra pessoa.
+- Primeira frase forte, nos 2 primeiros segundos. Virada ou surpresa no final.
+- Evitar tragédia, política, fofoca de pessoa real e boato. Conferir a data e os fatos.
+- Anotar em fontes.md por que o tema está em alta. Não prometer que vai viralizar.
+
 ## Passo a passo
 1. **Tema.** Ver a tabela "Já feitos" e não repetir. Rodar os estilos: humor, dica de IA, curiosidade, trabalhar com IA, ache a mentira, teste de preço, série "Dia N", **"E se...?"** (ideias em `IDEIAS.md`).
 2. **Fatos.** Curiosidade e dica: conferir em pelo menos 2 fontes boas e anotar os links em `fontes.md` na pasta do vídeo. Sem fonte, trocar de tema. Nada de saúde, política, dinheiro garantido ou pessoa real.
