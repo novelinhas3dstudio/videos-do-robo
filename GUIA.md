@@ -45,13 +45,16 @@ Títulos em y 270 a 350, pés dos personagens em y 1300, legenda em y 1345 a 152
 2. **Fatos.** Curiosidade e dica: conferir em pelo menos 2 fontes boas e anotar os links em `fontes.md` na pasta do vídeo. Sem fonte, trocar de tema. Nada de saúde, política, dinheiro garantido ou pessoa real.
 3. **Roteiro.** Gancho nos 2 primeiros segundos, frases curtas, final com uma pergunta de verdade sobre o tema (nada de "marca alguém", "curte" ou "salva"). Texto original.
 4. **Voz.** ElevenLabs `eleven_v4`, voz Paulo `o1OFbwdvCgUIEgO4HfqF`, 1 geração. Guardar os tempos das palavras em `palavras.json` ([texto, início, fim], sem as marcações entre colchetes).
-5. **Pasta nova** em `videos/AAAA-MM-DD-estilo-tema/`, copiando `cena.html` e `audio.py` do último vídeo. Mudar em `cena.html`: `G` (grupos de legenda), `vis(t)` (o que aparece em cima), as caras em `face(t)` e os gestos em `draw(t)`. Em `audio.py`: pausas e efeitos.
+5. (Jeito novo, desde 01/01: `estudio/bipo/base.html` + `PASTA/cena.js` com `vis(t)`, `humor(t)` e `acena(t)`; som com `estudio/capi/audio.py` e `"musica":"bipo"` no `som.json`; quadros com `BASE=estudio/bipo/base.html bash estudio/capi/ver.sh ...`.) **Pasta nova** em `videos/AAAA-MM-DD-estilo-tema/`, copiando `cena.html` e `audio.py` do último vídeo. Mudar em `cena.html`: `G` (grupos de legenda), `vis(t)` (o que aparece em cima), as caras em `face(t)` e os gestos em `draw(t)`. Em `audio.py`: pausas e efeitos.
 6. `python audio.py PASTA PASTA` (precisa de numpy e scipy), `node estudio/render.js PASTA ver 1,5,9...` e OLHAR os quadros. Nada cortado, nada em cima da legenda, português certo.
 7. `bash estudio/monta.sh PASTA`, olhar uma folha de quadros, conferir duração e volume.
 8. Commit e push na `main`. Link público: `https://raw.githubusercontent.com/novelinhas3dstudio/videos-do-robo/main/PASTA/video.mp4`. Conferir que abre.
 9. Agendar no Instagram (REEL) e no TikTok, um post para cada, com legenda curta, 3 a 5 hashtags e aviso de conteúdo feito com IA.
 
 Textos da legenda ficam entre y 222 e 392; desenhos entre y 430 e 950; o robô ocupa de 960 para baixo.
+
+## Adiantados (ver ANTES de fazer vídeo novo)
+Em 30/12 a pessoa pediu para adiantar os próximos dias e quis revisar. Os vídeos de 31/12 18:00, 01/01 e 02/01 já estão prontos: não refazer. Conferir no Metricool se já estão agendados. Se a pessoa pediu mudança, fazer a mudança antes. Se ela não respondeu até a rotina do dia anterior ao da postagem, agendar como está (ela já autorizou postar sem pedir).
 
 ## Já feitos
 | Data | Estilo | Tema | Pasta |
@@ -60,3 +63,7 @@ Textos da legenda ficam entre y 222 e 392; desenhos entre y 430 e 950; o robô o
 | 2026-12-30 | humor | Vida de robô: gostei mais do primeiro | videos/2026-12-30-humor-vida-de-robo |
 | 2026-12-31 | nessa cidade | É proibido reclamar | videos/2026-12-31-nessa-cidade-proibido-reclamar |
 | 2026-12-31 | e se | Promessa de Ano Novo fosse obrigatória | videos/2026-12-31-e-se-promessa-obrigatoria |
+| 2027-01-01 11:00 | curiosidade | O calendário está errado (setembro = sete) | videos/2027-01-01-curiosidade-calendario-errado |
+| 2027-01-01 18:00 | IA | Por que a IA inventa resposta | videos/2027-01-01-ia-por-que-inventa |
+| 2027-01-02 11:00 | nessa cidade | Toda mentira vira um pato | videos/2027-01-02-nessa-cidade-mentira-vira-pato |
+| 2027-01-02 18:00 | e se | A internet acabasse por um dia | videos/2027-01-02-e-se-internet-acabasse |

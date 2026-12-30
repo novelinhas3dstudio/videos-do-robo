@@ -1,8 +1,8 @@
 #!/bin/bash
-# bash estudio/capi/ver.sh PASTA "0.8,2.2,..." SAIDA PYTHON : junta base+cena e faz folhas de quadros SAIDA0.jpg, SAIDA1.jpg
+# (Bipo: BASE=estudio/bipo/base.html bash ...) bash estudio/capi/ver.sh PASTA "0.8,2.2,..." SAIDA PYTHON : junta base+cena e faz folhas de quadros SAIDA0.jpg, SAIDA1.jpg
 D="$1"; T="$2"; O="$3"; PY="${4:-python3}"; E="$(dirname "$0")"
 python3 -c "
-import sys;s=open('$E/base.html').read();open('$D/cena.html','w').write(s.replace('CENA',open('$D/cena.js').read()))"
+import sys;s=open('${BASE:-$E/base.html}').read();open('$D/cena.html','w').write(s.replace('CENA',open('$D/cena.js').read()))"
 IFS=, read -ra A <<< "$T"; n=$(( (${#A[@]}+2)/3 )); j(){ local IFS=,; echo "$*"; }
 for k in 0 1 2; do p=("${A[@]:k*n:n}"); [ ${#p[@]} -gt 0 ] && node "$E/../render.js" "$D" ver "$(j "${p[@]}")" & done; wait
 "$PY" - "$D" "$T" "$O" <<'P'

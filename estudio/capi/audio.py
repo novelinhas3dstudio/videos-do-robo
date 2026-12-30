@@ -17,6 +17,15 @@ def chocalho():t=t_(.05);return bp(no(t),4000,12000)*np.exp(-t*70)
 def kick():t=t_(.2);return np.sin(2*np.pi*(50*t+.7*(1-np.exp(-t*30))))*np.exp(-t*18)
 hz=lambda b:440*2**((b-69)/12)
 bt=60/116;pr=[(48,[60,64,67]),(45,[57,60,64]),(53,[57,60,65]),(55,[59,62,67])];i=0
+if c.get('musica')=='bipo':
+    bt=60/112;R7=[0,7,12,7,3,7,10,7];lin=lambda q:lp(np.sign(si(q,t_(.25))),1500)*np.exp(-t_(.25)*10)
+    while i*bt/2<T-.4:
+        t=i*bt/2;k=i%8;b=[45,41,48,43][(i//8)%4]
+        if k in(0,3,6):put(m,baixo(hz(b)),t,.6)
+        put(m,lin(hz(b+24+R7[k]-(1 if b==45 and k==4 else 0)+(1 if b!=45 and k==4 else 0))),t,.1)
+        if k%4==0:put(m,kick(),t,.7)
+        if k%4==2:put(m,bp(no(t_(.14)),900,4000)*np.exp(-t_(.14)*32),t,.4)
+        put(m,chocalho(),t,.12);i+=1
 while i*bt/2<T-.4:
     t=i*bt/2;r,a=pr[(i//8)%4];k=i%8
     if k in(0,3,4,6):put(m,baixo(hz(r-12+(7 if k==6 else 0))),t,.5)
@@ -35,6 +44,9 @@ F={'pop':lambda:si(520,t_(.12))*np.exp(-t_(.12)*30),'plim':lambda:(si(1320,t_(.6
 'bateria':lambda:sum(np.pad((kick() if j%2==0 else bp(no(t_(.2)),900,6000)*np.exp(-t_(.2)*25)),(int(j*.17*SR),int(1.9*SR)-int(j*.17*SR)-len(t_(.2)))) for j in range(9)),
 'galo':lambda:np.concatenate([lp(np.sign(np.sin(2*np.pi*np.cumsum(np.full(int(d*SR),1.)*f*(1+.03*si(28,t_(d))))/SR)),2600)*np.sin(np.pi*t_(d)/d)**.5 for f,d in[(620,.14),(780,.14),(930,.4),(700,.25)]])*.6,
 'trava':lambda:np.concatenate([bp(no(t_(.05)),1200,5000)*np.exp(-t_(.05)*60),np.zeros(int(.07*SR)),(si(210,t_(.15))+bp(no(t_(.15)),900,4000)*.5)*np.exp(-t_(.15)*30)]),
+'qua':lambda:(lambda t:bp(np.sign(np.sin(2*np.pi*np.cumsum(330-420*t)/SR))*np.minimum(1,t*60)*np.exp(-t*9),700,2600)*1.6)(t_(.26)),
+'toc':lambda:np.concatenate([lp(no(t_(.09)),700)*np.exp(-t_(.09)*45)*2.2,np.zeros(int(.1*SR))]*3),
+'vibra':lambda:lp(np.sign(si(150,t_(.5))),900)*(si(12,t_(.5))>0)*.5,
 'chuva1':lambda:chuva(1.2),'chuva3':lambda:chuva(3),'chuva7':lambda:chuva(7.3)}
 for t,s,k in c['fx']:put(fx,F[s](),t,k)
 e=sosfilt(butter(1,6,fs=SR,output='sos'),np.abs(v));mix=np.tanh((v+m*.26*(1-.5*np.clip(e/.08,0,1))+fx*.55)*1.05)

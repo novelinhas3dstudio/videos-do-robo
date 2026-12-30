@@ -11,7 +11,7 @@ Conferir os fatos antes de cada um. Marcar com [x] quando virar vídeo.
 - [ ] E se todo o gelo do mundo derretesse?
 
 ## Dia a dia
-- [ ] E se a internet acabasse por um dia?
+- [x] E se a internet acabasse por um dia?
 - [ ] E se ninguém mais precisasse dormir?
 - [ ] E se todo mundo no mundo pulasse ao mesmo tempo?
 - [ ] E se as abelhas sumissem?
