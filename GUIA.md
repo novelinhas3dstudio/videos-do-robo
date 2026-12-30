@@ -1,6 +1,6 @@
-# Vídeos do robô: como fazer um por dia
+# Vídeos do robô: como fazer dois por dia
 
-Um vídeo vertical por dia (1080x1920, 20 a 35 s) com o robô apresentando. Tudo é montado por código, sem vídeo pago.
+Dois vídeos verticais por dia, às 11:00 e às 18:00 de Manaus (1080x1920, 20 a 35 s cada), com o robô apresentando. Tudo é montado por código, sem vídeo pago.
 
 ## Passo a passo
 1. **Tema.** Ver a tabela "Já feitos" e não repetir. Rodar os estilos: humor, dica de IA, curiosidade, trabalhar com IA, ache a mentira, teste de preço, série "Dia N", **"E se...?"** (ideias em `IDEIAS.md`).
