@@ -24,3 +24,4 @@ Conferir os fatos antes de cada um. Marcar com [x] quando virar vídeo.
 - [ ] E se você tivesse um robô que faz tudo em casa?
 - [ ] E se a IA pudesse ler seus pensamentos?
 - [ ] E se eu, o robô, tirasse férias?
+- [x] E se toda promessa de Ano Novo fosse obrigatória? (feito para 31/12/2026)
