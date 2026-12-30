@@ -5,8 +5,12 @@ Dois vídeos verticais por dia, às 11:00 e às 18:00 de Manaus (1080x1920, 20 a
 **O robô se chama Bipo.** Ele é curioso, engraçado e tenta entender os humanos. Falar o nome quando couber ("Eu sou o Bipo"), sem repetir em toda frase, e usar #bipo na legenda.
 
 ## Cronograma (um dia sim, um dia não)
-- **Dia do Bipo** (30/12, 01/01, 03/01...): 2 vídeos dele, sobre curiosidades e IA.
-- **Dia do personagem novo** (31/12, 02/01, 04/01...): 1 "E se...?" e 1 "Nessa cidade". Personagem e formato: AINDA NÃO DEFINIDOS. Até lá, o Bipo cobre esses dias.
+- **Dia do Bipo** (30/12, 01/01, 03/01...): 2 vídeos dele, sobre curiosidades e IA. **Mínimo de 40 segundos** (ideal 42 a 50).
+- **Dia do personagem novo** (31/12, 02/01, 04/01...): 1 "E se...?" e 1 "Nessa cidade". **1 minuto e pouco** (1:05 a 1:15). Personagem: AINDA NÃO DEFINIDO. Até lá, o Bipo cobre esses dias.
+
+## Formato "Nessa cidade" (desenho 2D, só ritmo e estrutura da referência)
+1. Regra maluca logo na primeira frase. 2. Como funciona, com um elemento visual que aparece em todo mundo. 3. Dois ou três exemplos rápidos, cada um maior que o outro. 4. Quem tentou burlar. 5. Alguém comum quebra tudo. 6. Virada ou pergunta no fim.
+Troca de cena a cada 3 a 5 segundos. História, personagem, falas e desenhos sempre nossos.
 
 ## Passo a passo
 1. **Tema.** Ver a tabela "Já feitos" e não repetir. Rodar os estilos: humor, dica de IA, curiosidade, trabalhar com IA, ache a mentira, teste de preço, série "Dia N", **"E se...?"** (ideias em `IDEIAS.md`).
