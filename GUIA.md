@@ -4,6 +4,10 @@ Dois vídeos verticais por dia, às 11:00 e às 18:00 de Manaus (1080x1920, 20 a
 
 **O robô se chama Bipo.** Ele é curioso, engraçado e tenta entender os humanos. Falar o nome quando couber ("Eu sou o Bipo"), sem repetir em toda frase, e usar #bipo na legenda.
 
+## Cronograma (um dia sim, um dia não)
+- **Dia do Bipo** (30/12, 01/01, 03/01...): 2 vídeos dele, sobre curiosidades e IA.
+- **Dia do personagem novo** (31/12, 02/01, 04/01...): 1 "E se...?" e 1 "Nessa cidade". Personagem e formato: AINDA NÃO DEFINIDOS. Até lá, o Bipo cobre esses dias.
+
 ## Passo a passo
 1. **Tema.** Ver a tabela "Já feitos" e não repetir. Rodar os estilos: humor, dica de IA, curiosidade, trabalhar com IA, ache a mentira, teste de preço, série "Dia N", **"E se...?"** (ideias em `IDEIAS.md`).
 2. **Fatos.** Curiosidade e dica: conferir em pelo menos 2 fontes boas e anotar os links em `fontes.md` na pasta do vídeo. Sem fonte, trocar de tema. Nada de saúde, política, dinheiro garantido ou pessoa real.
@@ -20,4 +24,5 @@ Textos da legenda ficam entre y 222 e 392; desenhos entre y 430 e 950; o robô o
 ## Já feitos
 | Data | Estilo | Tema | Pasta |
 |---|---|---|---|
+| 2026-12-30 | curiosidade e IA | As letras tortas do "não sou um robô" | videos/2026-12-30-curiosidade-letras-tortas |
 | 2026-12-30 | humor | Vida de robô: gostei mais do primeiro | videos/2026-12-30-humor-vida-de-robo |
