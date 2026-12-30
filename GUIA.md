@@ -28,6 +28,11 @@ Troca de cena a cada 3 a 5 segundos. História, personagem, falas e desenhos sem
 - Evitar tragédia, política, fofoca de pessoa real e boato. Conferir a data e os fatos.
 - Anotar em fontes.md por que o tema está em alta. Não prometer que vai viralizar.
 
+## Duas redes (Metricool, marca 9446550)
+- Instagram e TikTok (@bipo.robo), ligados em 30/12. Agendar um post separado para cada rede, no mesmo horário.
+- No TikTok, o `tiktokData.title` é OBRIGATÓRIO, junto com `isAigc: true` e `privacyOption: PUBLIC_TO_EVERYONE`.
+- Plano grátis: 20 posts por mês, contando um por rede.
+
 ## Passo a passo
 1. **Tema.** Ver a tabela "Já feitos" e não repetir. Rodar os estilos: humor, dica de IA, curiosidade, trabalhar com IA, ache a mentira, teste de preço, série "Dia N", **"E se...?"** (ideias em `IDEIAS.md`).
 2. **Fatos.** Curiosidade e dica: conferir em pelo menos 2 fontes boas e anotar os links em `fontes.md` na pasta do vídeo. Sem fonte, trocar de tema. Nada de saúde, política, dinheiro garantido ou pessoa real.
