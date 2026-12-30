@@ -24,6 +24,3 @@ Conferir os fatos antes de cada um. Marcar com [x] quando virar vídeo.
 - [ ] E se você tivesse um robô que faz tudo em casa?
 - [ ] E se a IA pudesse ler seus pensamentos?
 - [ ] E se eu, o robô, tirasse férias?
-
-## Do perfil
-- [ ] E se os personagens da novelinha descobrissem que são feitos por IA?
