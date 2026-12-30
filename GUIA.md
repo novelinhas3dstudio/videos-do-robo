@@ -2,6 +2,8 @@
 
 Dois vídeos verticais por dia, às 11:00 e às 18:00 de Manaus (1080x1920, 20 a 35 s cada), com o robô apresentando. Tudo é montado por código, sem vídeo pago.
 
+**O robô se chama Bipo.** Ele é curioso, engraçado e tenta entender os humanos. Falar o nome quando couber ("Eu sou o Bipo"), sem repetir em toda frase, e usar #bipo na legenda.
+
 ## Passo a passo
 1. **Tema.** Ver a tabela "Já feitos" e não repetir. Rodar os estilos: humor, dica de IA, curiosidade, trabalhar com IA, ache a mentira, teste de preço, série "Dia N", **"E se...?"** (ideias em `IDEIAS.md`).
 2. **Fatos.** Curiosidade e dica: conferir em pelo menos 2 fontes boas e anotar os links em `fontes.md` na pasta do vídeo. Sem fonte, trocar de tema. Nada de saúde, política, dinheiro garantido ou pessoa real.
