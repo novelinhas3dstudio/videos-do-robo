@@ -13,6 +13,13 @@ Dois vídeos verticais por dia, às 11:00 e às 18:00 de Manaus (1080x1920, 20 a
 1. Regra maluca logo na primeira frase. 2. Como funciona, com um elemento visual que aparece em todo mundo. 3. Dois ou três exemplos rápidos, cada um maior que o outro. 4. Quem tentou burlar. 5. Alguém comum quebra tudo. 6. Virada ou pergunta no fim.
 Troca de cena a cada 3 a 5 segundos. História, personagem, falas e desenhos sempre nossos.
 
+## Para a conta poder monetizar
+- Tudo original: texto, personagem, desenho, som. Nada de trecho ou música dos outros.
+- Sempre `isAiGenerated: true`.
+- Não pedir curtida, marcação ou compartilhamento ("marca alguém", "curte se"). Pergunta de verdade sobre o tema pode.
+- Sempre animado: nada de imagem parada, sequência de fotos, vídeo em looping ou só texto na tela.
+- Fatos conferidos. Temas variados, sem repetir roteiro.
+
 ## Passo a passo
 1. **Tema.** Ver a tabela "Já feitos" e não repetir. Rodar os estilos: humor, dica de IA, curiosidade, trabalhar com IA, ache a mentira, teste de preço, série "Dia N", **"E se...?"** (ideias em `IDEIAS.md`).
 2. **Fatos.** Curiosidade e dica: conferir em pelo menos 2 fontes boas e anotar os links em `fontes.md` na pasta do vídeo. Sem fonte, trocar de tema. Nada de saúde, política, dinheiro garantido ou pessoa real.
