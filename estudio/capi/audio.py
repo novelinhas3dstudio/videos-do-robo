@@ -47,6 +47,10 @@ F={'pop':lambda:si(520,t_(.12))*np.exp(-t_(.12)*30),'plim':lambda:(si(1320,t_(.6
 'qua':lambda:(lambda t:bp(np.sign(np.sin(2*np.pi*np.cumsum(330-420*t)/SR))*np.minimum(1,t*60)*np.exp(-t*9),700,2600)*1.6)(t_(.26)),
 'toc':lambda:np.concatenate([lp(no(t_(.09)),700)*np.exp(-t_(.09)*45)*2.2,np.zeros(int(.1*SR))]*3),
 'vibra':lambda:lp(np.sign(si(150,t_(.5))),900)*(si(12,t_(.5))>0)*.5,
+'rugido':lambda:(lambda t:lp(np.sign(np.sin(2*np.pi*np.cumsum(95+30*np.sin(np.pi*t/1.1)+14*si(23,t))/SR))+no(t)*.8,900)*np.sin(np.pi*t/1.1)**.7*1.5)(t_(1.1)),
+'cresce':lambda:(lambda t:lp(np.sin(2*np.pi*np.cumsum(160+900*t**2)/SR)*np.minimum(1,(.6-t)*12)*np.minimum(1,t*20),3000)*.7)(t_(.6)),
+'encolhe':lambda:(lambda t:np.sin(2*np.pi*np.cumsum(900*np.exp(-t*3.5)+120)/SR)*np.minimum(1,(.5-t)*12)*.7)(t_(.5)),
+'passo':lambda:(si(48,t_(.35))*1.6+.6*lp(no(t_(.35)),300))*np.exp(-t_(.35)*12),
 'chuva1':lambda:chuva(1.2),'chuva3':lambda:chuva(3),'chuva7':lambda:chuva(7.3)}
 for t,s,k in c['fx']:put(fx,F[s](),t,k)
 e=sosfilt(butter(1,6,fs=SR,output='sos'),np.abs(v));mix=np.tanh((v+m*.26*(1-.5*np.clip(e/.08,0,1))+fx*.55)*1.05)

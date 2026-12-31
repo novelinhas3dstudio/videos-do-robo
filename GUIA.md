@@ -16,7 +16,7 @@ Troca de cena a cada 3 a 5 segundos. História, personagem, falas e desenhos sem
 1. Gerar a voz e salvar `PASTA/voz.mp3`. Escrever `PASTA/frases.txt`, uma linha para cada trecho entre pausas (a voz da Rebeca não devolve o tempo das palavras).
 2. `python3 estudio/capi/tempos.py PASTA`: compara pausas e frases. O número de letras por segundo deve ficar parecido (12 a 20); se não, juntar ou separar linhas. Gera `palavras.json` e `blocos.json`. Para alongar, `PASTA/pausas.json` com `{"3":0.3}` (segundos a mais antes da frase 3).
 3. `PASTA/som.json` (efeitos e trechos sem música) e `estudio/capi/audio.py PASTA`.
-4. `PASTA/cena.js` com `cena(t)`, usando as peças de `kit.js` (capi, gente, cidade, sala, nuvem, balao, title...). Copiar do último vídeo da Capi.
+4. `PASTA/cena.js` com `cena(t)`, usando as peças de `kit.js` e os bichos de `bichos.js` (galinha, dino, preguica, tatu, cavalo, cao, carro, arvore, quintal) (capi, gente, cidade, sala, nuvem, balao, title...). Copiar do último vídeo da Capi.
 5. `bash estudio/capi/ver.sh PASTA "1,5,9" SAIDA PYTHON`: junta tudo em `cena.html` e faz folhas de quadros para OLHAR. Depois `bash estudio/monta.sh PASTA` (uns 2 minutos, rodar em segundo plano).
 Títulos em y 270 a 350, pés dos personagens em y 1300, legenda em y 1345 a 1525.
 
@@ -67,3 +67,4 @@ Os vídeos de 31/12 a 02/01 foram liberados pela pessoa e estão TODOS agendados
 | 2027-01-01 18:00 | IA | Por que a IA inventa resposta | videos/2027-01-01-ia-por-que-inventa |
 | 2027-01-02 11:00 | nessa cidade | Toda mentira vira um pato | videos/2027-01-02-nessa-cidade-mentira-vira-pato |
 | 2027-01-02 18:00 | e se | A internet acabasse por um dia | videos/2027-01-02-e-se-internet-acabasse |
+| 2026-12-30 (extra, pedido da pessoa) | e se | Todos os animais voltassem à forma antiga | videos/extra-e-se-forma-antiga |
