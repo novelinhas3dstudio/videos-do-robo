@@ -54,7 +54,7 @@ Títulos em y 270 a 350, pés dos personagens em y 1300, legenda em y 1345 a 152
 Textos da legenda ficam entre y 222 e 392; desenhos entre y 430 e 950; o robô ocupa de 960 para baixo.
 
 ## Adiantados (ver ANTES de fazer vídeo novo)
-Em 30/12 a pessoa pediu para adiantar os próximos dias e quis revisar. Os vídeos de 31/12 18:00, 01/01 e 02/01 já estão prontos: não refazer. Conferir no Metricool se já estão agendados. Se a pessoa pediu mudança, fazer a mudança antes. Se ela não respondeu até a rotina do dia anterior ao da postagem, agendar como está (ela já autorizou postar sem pedir).
+Os vídeos de 31/12 a 02/01 foram liberados pela pessoa e estão TODOS agendados no Metricool nas duas redes (30/12, 20:37): não refazer nem agendar de novo. O próximo dia a fazer é 03/01 (Bipo). Em janeiro, 8 dos 20 posts grátis já estão usados por 01 e 02/01.
 
 ## Já feitos
 | Data | Estilo | Tema | Pasta |
